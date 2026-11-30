@@ -1,0 +1,13 @@
+x' = alpha*x - beta*x*y
+y' = delta*x*y - gamma*y
+
+par alpha=1.1, beta=0.4, gamma=0.4, delta=0.1
+init x=5, y=5
+
+# il punto di equilibrio non banale si trova a coordinate (gamma/delta, alpha/beta)
+# nel plot imposto (approssimativamente) asse x = [-0.5, 3*gamma/delta]
+# 		                         asse y = [-0.5, 3*alpha/beta]
+
+@ xp=x, yp=y, xlo=-0.5, xhi=12, ylo=-0.5, yhi=8
+
+done

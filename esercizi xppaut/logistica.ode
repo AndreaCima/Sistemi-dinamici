@@ -1,0 +1,9 @@
+s' = 1
+x' = r*x*(1-x/K)
+
+par r=1, K=1
+init s=0, x=0.5
+
+@ xp=s, yp=x, xlo=0, xhi=50, ylo=-0.5, yhi=1.5
+
+done

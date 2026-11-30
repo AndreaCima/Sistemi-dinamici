@@ -1,0 +1,9 @@
+
+s'=1
+u'= r+u^2
+
+par r=-1
+init u=0, s=0
+
+@ xp=s, yp=u, ylo=-1.5, yhi=1.5
+done

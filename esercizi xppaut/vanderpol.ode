@@ -1,0 +1,8 @@
+x'=y
+y'=mu*(1-x^2)*y-x
+
+par mu=1.5
+init x=0.1 y=0.1
+
+@ xp=x, yp=y, xlo=-3.5, xhi=3.5, ylo=-4, yhi=4
+done
