@@ -1,0 +1,11 @@
+u'=a*u^2 - u*v
+v'=-a*v + u^2
+
+par a=1
+init u=0, v=0
+
+@ xp=u, yp=v, xlo=-1, xhi=2, ylo=-2, yhi=2
+
+
+
+done
