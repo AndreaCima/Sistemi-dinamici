@@ -1,0 +1,10 @@
+x' = a*x+b*y
+y' = c*x+d*y
+
+par a=-3, b=-4, c=2, d=1
+
+init x=1, y=1
+
+@ xp=x, yp=y, xlo=-1, ylo=-1, xhi=1, yhi=1
+
+done
