@@ -1,10 +1,40 @@
+# esercizio 2 dell'esercitazione 5.1
+# scegliere i parametri della matrice del sistema A = [a b; c d] per fare in modo che ci 
+# siano orbite nello spazio delle fasi con 
+# 1) punto sella
+# 2) nodo (stabile o instabile)
+# 3) fuoco (stabile o instabile)
+# 4) centro 
+
 x' = a*x+b*y
 y' = c*x+d*y
 
-par a=-3, b=-4, c=2, d=1
+##################################################
+# D = (trA)^2 - 4*detA determinante del polinomio caratteristico
 
-init x=1, y=1
+# punto sella ---> detA < 0
+par a=1, b=0, c=0, d=-1
 
-@ xp=x, yp=y, xlo=-1, ylo=-1, xhi=1, yhi=1
+# nodo stabile ---> detA > 0, trA < 0; D > 0
+# par a=-2, b=0, c=0, d=-1 
+
+# nodo instabile ---> detA > 0; trA > 0; D > 0
+# par a=2, b=0, c=0, d=1
+
+# fuoco stabile ---> detA > 0, trA < 0; D < 0  
+# autovalori complessi coniugati con parte reale negativa
+# par a=-1, b=1, c=-1, d=-1
+
+# fuoco instabile ---> detA > 0, trA > 0; D < 0  
+# autovalori complessi coniugati con parte reale positiva
+# par a=1, b=1, c=-1, d=1
+
+# centro ---> detA > 0; trA = 0
+# autovalori immaginari
+# a=0, b=1, c=-1, d=0
+
+init x=0, y=0
+
+@ xp=x, yp=y, xlo=-5, ylo=-5, xhi=5, yhi=5
 
 done
